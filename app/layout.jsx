@@ -30,6 +30,9 @@ export const metadata = {
   authors: [{ name: "Hasnain Iqbal", url: siteUrl }],
   creator: "Hasnain Iqbal",
   publisher: "Hasnain Iqbal",
+  verification: {
+    google:"RapyyhKi0et1ebSxqyTzPGctYlpL7D59IJDNwETIPys",
+  },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
