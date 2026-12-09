@@ -75,11 +75,11 @@ export default function About() {
             </div>
             <div className="profile-row">
               <span> Work mode </span>
-              <strong> Remote / Hybrid </strong>
+              <strong> Onsite / Remote / Hybrid </strong>
             </div>
             <div className="profile-row">
               <span> Speciality </span>
-              <strong> React + Modern UI </strong>
+              <strong> React + Modern UI + Ant Design + API Integration </strong>
             </div>
             <div className="profile-code">
               <span> npm </span> run <strong> build </strong>

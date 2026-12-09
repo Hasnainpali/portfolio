@@ -112,7 +112,7 @@ export default function Hero() {
             </div>
 
             <div className="hero-stat">
-              <strong>Remote</strong>
+              <strong>Onsite-Hybrid-Remote</strong>
               <span>Open to Work</span>
             </div>
           </div>

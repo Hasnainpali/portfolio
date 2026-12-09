@@ -1,68 +1,126 @@
+
+import {
+  Code2,
+  Palette,
+  Database,
+  Workflow,
+  ArrowUpRight,
+} from "lucide-react";
+
+const skillGroups = [
+  {
+    number: "01",
+    title: "Frontend Development",
+    description: "Building fast, scalable and interactive web experiences.",
+    icon: Code2,
+    skills: [
+      "React.js",
+      "Next.js",
+      "JavaScript ES6+",
+      "HTML5",
+      "CSS3",
+    ],
+  },
+  {
+    number: "02",
+    title: "UI / UX & Styling",
+    description: "Creating responsive and polished user interfaces.",
+    icon: Palette,
+    skills: [
+      'Figma',
+      "Tailwind CSS",
+      "Ant Design",
+      "Material UI",
+      "Bootstrap",
+      "Responsive UI",
+    ],
+  },
+  {
+    number: "03",
+    title: "State & API Management",
+    description: "Managing application data and API integrations.",
+    icon: Database,
+    skills: [
+      "Redux Toolkit",
+      "RTK Query",
+      "Context API",
+      "REST APIs",
+      "API Integration",
+    ],
+  },
+  {
+    number: "04",
+    title: "Development Workflow",
+    description: "Tools and practices for reliable development.",
+    icon: Workflow,
+    skills: [
+      "Git",
+      "GitHub",
+      'SourceTree',
+      'Docker',
+      "Vercel",
+      "Debugging",
+      "Code Reviews",
+    ],
+  },
+];
+
 export default function Skills() {
   return (
-    <>
-      <section className="section skills-section" id="skills">
-        <div className="container">
-          <div className="section-heading reveal">
-            <p className="section-kicker"> SKILLS </p>
-            <h2>
-              {" "}
-              Tools I use to <span> ship. </span>
-            </h2>
-            <p>
-              {" "}
-              Focused on the frontend stack used to build real-world,
-              maintainable applications.{" "}
-            </p>
-          </div>
-          <div className="skills-grid">
-            <article className="skill-card reveal">
-              <span className="skill-number"> 01 </span>
-              <h3> Frontend </h3>
-              <div className="skill-tags">
-                <span>React.js</span>
-                <span>Next.js</span>
-                <span>JavaScript ES6+</span>
-                <span>HTML5</span>
-                <span>CSS3</span>
-              </div>
-            </article>
-            <article className="skill-card reveal">
-              <span className="skill-number"> 02 </span>
-              <h3> UI &amp; Design </h3>
-              <div className="skill-tags">
-                <span>Ant Design</span>
-                <span>Material UI</span>
-                <span>Tailwind CSS</span>
-                <span>Bootstrap</span>
-                <span>Responsive UI</span>
-              </div>
-            </article>
-            <article className="skill-card reveal">
-              <span className="skill-number"> 03 </span>
-              <h3> State &amp; Data </h3>
-              <div className="skill-tags">
-                <span>Redux Toolkit</span>
-                <span>RTK Query</span>
-                <span>Context API</span>
-                <span>REST APIs</span>
-                <span>API Integration</span>
-              </div>
-            </article>
-            <article className="skill-card reveal">
-              <span className="skill-number"> 04 </span>
-              <h3> Workflow </h3>
-              <div className="skill-tags">
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>Vercel</span>
-                <span>Debugging</span>
-                <span>Code Reviews</span>
-              </div>
-            </article>
-          </div>
+    <section className="section skills-section" id="skills">
+      <div className="container">
+
+        <div className="section-heading reveal">
+          <p className="section-kicker">MY EXPERTISE</p>
+
+          <h2>
+            Skills that bring <span>ideas to life.</span>
+          </h2>
+
+          <p>
+            The technologies and tools I use to transform ideas
+            into scalable, modern web applications.
+          </p>
         </div>
-      </section>
-    </>
+
+        <div className="skills-grid">
+          {skillGroups.map((group) => {
+            const Icon = group.icon;
+
+            return (
+              <article className="skill-card reveal" key={group.number}>
+                <div className="skill-card-top">
+                  <div className="skill-icon">
+                    <Icon size={23} strokeWidth={1.7} />
+                  </div>
+
+                  <span className="skill-number">
+                    {group.number}
+                  </span>
+                </div>
+
+                <h3>{group.title}</h3>
+
+                <p className="skill-description">
+                  {group.description}
+                </p>
+
+                <div className="skill-tags">
+                  {group.skills.map((skill) => (
+                    <span key={skill}>{skill}</span>
+                  ))}
+                </div>
+
+                <div className="skill-card-footer">
+                  <span>CORE COMPETENCY</span>
+                  <ArrowUpRight size={17} />
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+      </div>
+    </section>
   );
 }
