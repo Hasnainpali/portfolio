@@ -8,22 +8,29 @@ const experiences = [
     company: "P3 Financial Group",
     type: "FULL-TIME",
     description:
-      "Working on frontend development for production applications and enterprise workflows.",
+      "Developing and maintaining production web applications for financial, insurance, and e-commerce platforms, working with modern frontend technologies and cross-functional teams.",
     responsibilities: [
-      "Develop scalable and reusable UI components using React.js.",
-      "Integrate REST APIs for reliable frontend-backend communication.",
-      "Optimize application performance and resolve UI issues.",
-      "Collaborate with backend teams to troubleshoot API and data flow issues.",
+      "Develop and maintain web applications using React.js, Redux, Redux Toolkit, Material UI, Tailwind CSS, and REST APIs for clients including Jubilee Insurance, Soneri Bank, and Must (e-commerce platform).",
+
+      "Build reusable UI components, responsive layouts, and interactive application features to support business requirements across financial, insurance, and e-commerce platforms.",
+
+      "Identify and resolve UI issues, troubleshoot frontend bugs, and improve application performance and responsiveness.",
+
+      "Collaborate with designers, project managers, and backend developers to translate project requirements into functional and user-friendly interfaces.",
+
+      "Participate in code reviews and follow established coding standards to maintain code quality and consistency.",
     ],
     technologies: [
       "React.js",
       "JavaScript",
-      "REST APIs",
+      "Redux",
       "Redux Toolkit",
-      "Ant Design",
+      "REST APIs",
       "Material UI",
       "Tailwind CSS",
-      "Git / GitHub",
+      "Ant Design",
+      "Git",
+      "GitHub",
       "SourceTree",
       "Docker",
     ],
@@ -36,18 +43,26 @@ const experiences = [
     company: "P3 Financial Group",
     type: "INTERNSHIP",
     description:
-      "Started my professional frontend development journey by working with React and modern UI technologies.",
+      "Started my professional frontend development journey by working on responsive web applications and learning practical frontend development workflows.",
     responsibilities: [
-      "Built responsive interfaces using React.js, Material UI and Bootstrap.",
-      "Assisted with API integrations and frontend improvements.",
-      "Performed debugging, testing and cross-browser compatibility fixes.",
-      "Participated in code reviews and followed frontend best practices.",
+      "Developed responsive web interfaces using React.js, JavaScript, HTML5, and CSS3.",
+
+      "Built reusable frontend components and page layouts using Material UI and Bootstrap.",
+
+      "Integrated REST APIs and handled data received from backend services.",
+
+      "Identified and fixed UI issues while testing application pages across different browsers.",
+
+      "Participated in code reviews and followed team development practices.",
     ],
     technologies: [
       "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
       "Material UI",
       "Bootstrap",
-      "JavaScript",
+      "REST APIs",
     ],
   },
 ];
@@ -69,7 +84,8 @@ export default function Experience() {
 
           <p>
             My professional journey, from learning frontend
-            development to building production-ready applications.
+            development to building production-ready applications
+            for financial, insurance, and e-commerce platforms.
           </p>
         </div>
 

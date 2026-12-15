@@ -3,20 +3,35 @@ const projects = [
   // {
   //   number: "01",
   //   name: "ShopHisaab",
-  //   subtitle: "Retail Management SaaS Platform",
+  //   subtitle: "Multi-Shop Business Management SaaS",
   //   category: "PERSONAL SAAS · FULL STACK",
+  //   status: "IN DEVELOPMENT",
   //   description:
-  //     "A business management platform bringing sales, purchases, inventory, customers, suppliers, khata, payments and reports into one workflow for shop owners.",
+  //     "A multi-shop business management platform designed to help retailers manage daily business operations through a single application.",
+  //   highlights: [
+  //     "Developing dashboard workflows for sales, purchases, products, customers, suppliers and expenses.",
+  //     "Building reusable interfaces for shop management, account handling and subscription workflows.",
+  //     "Integrating frontend features with REST APIs using RTK Query and managing application state with Redux Toolkit.",
+  //   ],
   //   image: "/images/Mern.jpg",
   //   featured: true,
-  //   technologies: ["Next.js", "React", "Node.js", "MongoDB", "RTK Query"],
+  //   technologies: [
+  //     "Next.js",
+  //     "React.js",
+  //     "Node.js",
+  //     "MongoDB",
+  //     "Redux Toolkit",
+  //     "RTK Query",
+  //     "Ant Design",
+  //     "Tailwind CSS",
+  //   ],
   //   links: [
   //     {
   //       label: "Explore QA Build",
   //       url: "https://shophisaab-client-qa.vercel.app/",
   //     },
   //     {
-  //       label: "Source Code",
+  //       label: "Frontend Code",
   //       url: "https://github.com/Hasnainpali/shophisaab_client",
   //     },
   //   ],
@@ -24,18 +39,25 @@ const projects = [
   {
     number: "01",
     name: "Soneri Business Now",
-    subtitle: "Enterprise Banking Platform",
+    subtitle: "Banking Platform",
     category: "PROFESSIONAL · FINTECH",
     description:
-      "Worked on frontend workflows, reusable React components, API-driven screens and responsive interfaces for an enterprise banking product.",
-    image: "/images/Soneri.png",
-    technologies: ["React", "Ant Design", "Tailwind CSS", "Redux Toolkit"],
-    links: [
-      // {
-      //   label: "View Product",
-      //   url: "https://businessnow-qa.cloudasset.com/login",
-      // },
+      "Contributed to frontend development for a business banking platform, working on responsive interfaces and data-driven application workflows.",
+    highlights: [
+      "Developed and maintained React components for banking dashboard interfaces and business workflows.",
+      "Integrated REST APIs to retrieve and display application data across frontend screens.",
+      "Worked with Redux Toolkit and modern UI libraries to maintain consistent layouts and application behavior.",
     ],
+    image: "/images/Soneri.png",
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Redux Toolkit",
+      "Ant Design",
+      "Tailwind CSS",
+      "REST APIs",
+    ],
+    links: [],
   },
   {
     number: "02",
@@ -43,15 +65,21 @@ const projects = [
     subtitle: "Insurance Dashboard",
     category: "PROFESSIONAL · INSURANCE",
     description:
-      "Contributed to responsive React interfaces, reusable UI components and REST API integrations for insurance workflows.",
-    image: "/images/Jubliee.jpg",
-    technologies: ["React", "Material UI", "Bootstrap", "REST APIs"],
-    links: [
-      // {
-      //   label: "View Product",
-      //   url: "https://insurance.jubileegeneral.com/login",
-      // },
+      "Worked on insurance dashboard interfaces, focusing on responsive layouts, reusable components and API-driven frontend functionality.",
+    highlights: [
+      "Developed and updated responsive dashboard interfaces using React.js and Material UI.",
+      "Integrated REST APIs to retrieve and present policy-related information.",
+      "Improved UI consistency by refining reusable components, layouts and frontend behavior.",
     ],
+    image: "/images/Jubliee.jpg",
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Material UI",
+      "Bootstrap",
+      "REST APIs",
+    ],
+    links: [],
   },
   {
     number: "03",
@@ -59,9 +87,20 @@ const projects = [
     subtitle: "Travel & Tourism Platform",
     category: "PERSONAL PROJECT",
     description:
-      "A modern travel experience featuring destination content, tour packages, galleries and inquiry-focused interfaces.",
+      "A travel website designed to present destinations, tour packages and travel experiences through a responsive and user-friendly interface.",
+    highlights: [
+      "Created responsive website sections to showcase destinations, travel packages and galleries.",
+      "Organized travel content into clear layouts to make browsing and exploring easier.",
+      "Added inquiry-focused sections to help visitors connect with the travel business.",
+    ],
     image: "/images/PF Jourenys.png",
-    technologies: ["React", "JavaScript", "API", "Responsive UI"],
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "API Integration",
+      "CSS",
+      "Responsive UI",
+    ],
     links: [
       {
         label: "Live Website",
@@ -79,9 +118,20 @@ const projects = [
     subtitle: "Construction Business Website",
     category: "PERSONAL PROJECT",
     description:
-      "A product-focused business website with responsive sections, product presentation, gallery and customer inquiry experience.",
+      "A business website created to present shuttering and construction-related products with clear product information and customer inquiry options.",
+    highlights: [
+      "Built responsive website sections to present products and business information.",
+      "Created product-focused layouts and gallery sections for a better browsing experience.",
+      "Structured the interface to make business details and customer inquiries easy to access.",
+    ],
     image: "/images/Shuttering.png",
-    technologies: ["HTML", "Tailwind CSS", "JavaScript", "Responsive UI"],
+    technologies: [
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "JavaScript",
+      "Responsive Design",
+    ],
     links: [
       {
         label: "Live Website",
@@ -103,13 +153,14 @@ export default function Projects() {
           <p className="section-kicker">SELECTED WORK</p>
 
           <h2>
-            Building ideas into{" "}
-            <span className="gradient-text">real products.</span>
+            From professional work to{" "}
+            <span className="gradient-text">personal products.</span>
           </h2>
 
           <p>
-            A collection of personal products and professional
-            experiences that demonstrate my frontend development journey.
+            A selection of professional projects and personal products
+            showcasing my experience in React development, frontend
+            architecture, API integration and responsive web design.
           </p>
         </div>
 
@@ -133,7 +184,7 @@ export default function Projects() {
                 </span>
 
                 <span className="project-image-index">
-                  {project.number} / 05
+                  {project.number} / {String(projects.length).padStart(2, "0")}
                 </span>
               </div>
 
@@ -151,7 +202,25 @@ export default function Projects() {
                   <span>{project.number}</span>
                 </div>
 
-                <p>{project.description}</p>
+                {project.status && (
+                  <span className="project-status">
+                    {project.status}
+                  </span>
+                )}
+
+                <p className="project-description">
+                  {project.description}
+                </p>
+
+                <div className="project-highlights">
+                  <strong>KEY CONTRIBUTIONS</strong>
+
+                  <ul>
+                    {project.highlights.map((highlight, index) => (
+                      <li key={index}>{highlight}</li>
+                    ))}
+                  </ul>
+                </div>
 
                 <div className="tags">
                   {project.technologies.map((tech) => (
@@ -159,25 +228,28 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <div className="project-actions">
-                  {project.links.map((link) => (
-                    <a
-                      href={link.url}
-                      key={link.label}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {link.label} ↗
-                    </a>
-                  ))}
-                </div>
+                {project.links.length > 0 && (
+                  <div className="project-actions">
+                    {project.links.map((link) => (
+                      <a
+                        href={link.url}
+                        key={link.label}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {link.label} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             </article>
           ))}
         </div>
 
         <div className="projects-bottom reveal">
-          <span>MORE PROJECTS & CODE</span>
+          <span>MORE PROJECTS &amp; CODE</span>
+
           <a
             href="https://github.com/Hasnainpali"
             target="_blank"

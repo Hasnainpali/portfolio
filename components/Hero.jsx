@@ -1,16 +1,17 @@
+
 "use client";
 
 import { useEffect, useState } from "react";
 
 const HERO_ROLES = [
-  "React Frontend Developer",
-  "Responsive UI Specialist",
+  "React.js Developer",
+  "Next.js Developer",
+  "Frontend UI Developer",
   "REST API Integration",
-  "Reusable React Components",
+  "Reusable Component Development",
 ];
 
 export default function Hero() {
-
   const [typedText, setTypedText] = useState("");
   const [roleIndex, setRoleIndex] = useState(0);
   const [deleting, setDeleting] = useState(false);
@@ -19,7 +20,8 @@ export default function Hero() {
     const currentRole = HERO_ROLES[roleIndex];
     const isComplete = typedText === currentRole;
     const isEmpty = typedText.length === 0;
-    const delay = isComplete ? 1300 : deleting ? 32 : 68;
+
+    const delay = isComplete ? 1500 : deleting ? 35 : 65;
 
     const timeout = window.setTimeout(() => {
       if (!deleting && !isComplete) {
@@ -40,25 +42,30 @@ export default function Hero() {
   return (
     <section className="hero" id="home">
       <div className="container hero-grid">
+        {/* Hero Content */}
         <div className="hero-content reveal">
           <div className="availability">
             <span className="status-dot" />
-            Open to frontend opportunities
+            Open to Frontend Opportunities
           </div>
 
-          <p className="eyebrow">Frontend Developer · Karachi, Pakistan</p>
+          <p className="eyebrow">
+            FRONTEND DEVELOPER <span>·</span> KARACHI, PAKISTAN
+          </p>
 
           <h1>
-            I turn complex ideas into{" "}
+            Building modern web applications with{" "}
             <span className="gradient-text">
-              clear digital experiences.
+              React &amp; Next.js.
             </span>
           </h1>
 
           <p className="hero-description">
-            I'm Hasnain Iqbal — a React Frontend Developer focused on
-            scalable interfaces, REST API integration, reusable
-            components and responsive user experiences.
+            I'm Hasnain Iqbal, a Frontend Developer with 2.5+ years of
+            professional experience building responsive web applications,
+            reusable UI components, dashboards, and API-driven interfaces.
+            I focus on writing maintainable code and creating practical
+            user experiences.
           </p>
 
           <div className="typed-line" aria-live="polite">
@@ -68,12 +75,12 @@ export default function Hero() {
 
           <div className="hero-actions">
             <a className="btn primary" href="#projects">
-              View My Work <span>↗</span>
+              Explore My Work <span>↗</span>
             </a>
 
             <a
               className="btn secondary"
-              href="/download/Hasnain%20Iqbal%20React%20Developer%20Resume.pdf"
+              href="/download/Hasnain_iqbal_React_Developer_CV.pdf"
               download="Hasnain-Iqbal-React-Developer-CV.pdf"
             >
               Download CV <span>↓</span>
@@ -88,7 +95,9 @@ export default function Hero() {
             >
               GitHub
             </a>
+
             <span>•</span>
+
             <a
               href="https://www.linkedin.com/in/hasnain-frontend-developer/"
               target="_blank"
@@ -96,24 +105,29 @@ export default function Hero() {
             >
               LinkedIn
             </a>
+
             <span>•</span>
-            <a href="mailto:hasnainpali321@gmail.com">Email</a>
+
+            <a href="mailto:hasnainpali321@gmail.com">
+              Email
+            </a>
           </div>
 
+          {/* Professional Highlights */}
           <div className="hero-stats">
             <div className="hero-stat">
-              <strong>2+</strong>
+              <strong>2.5+</strong>
               <span>Years Experience</span>
             </div>
 
             <div className="hero-stat">
-              <strong>10+</strong>
-              <span>Production Features</span>
+              <strong>React</strong>
+              <span>Core Expertise</span>
             </div>
 
             <div className="hero-stat">
-              <strong>Onsite-Hybrid-Remote</strong>
-              <span>Open to Work</span>
+              <strong>Next.js</strong>
+              <span>Modern Web Development</span>
             </div>
           </div>
         </div>
@@ -148,23 +162,29 @@ export default function Hero() {
 
               <div className="indent-2">
                 <span className="code-blue">role</span>:{" "}
-                <span className="code-green">"React Developer"</span>,
+                <span className="code-green">"Frontend Developer"</span>,
               </div>
 
               <div className="indent-2">
-                <span className="code-blue">focus</span>:{" "}
-                <span className="code-green">"Frontend"</span>,
+                <span className="code-blue">experience</span>:{" "}
+                <span className="code-orange">"2.5+ Years"</span>,
+              </div>
+
+              <div className="indent-2">
+                <span className="code-blue">company</span>:{" "}
+                <span className="code-green">"P3 Financial Group"</span>,
               </div>
 
               <div className="indent-2">
                 <span className="code-blue">stack</span>: [
                 <span className="code-green">"React"</span>,{" "}
-                <span className="code-green">"Next.js"</span>],
+                <span className="code-green">"Next.js"</span>,{" "}
+                <span className="code-green">"Redux"</span>],
               </div>
 
               <div className="indent-2">
-                <span className="code-blue">available</span>:{" "}
-                <span className="code-orange">true</span>
+                <span className="code-blue">focus</span>:{" "}
+                <span className="code-green">"Web Applications"</span>
               </div>
 
               <div>{"};"}</div>
@@ -172,17 +192,25 @@ export default function Hero() {
               <div className="code-cursor">_</div>
             </div>
 
-            <div className="floating-tech tech-react">React.js</div>
-            <div className="floating-tech tech-js">JavaScript</div>
-            <div className="floating-tech tech-ui">API + UI</div>
+            <div className="floating-tech tech-react">
+              React.js
+            </div>
+
+            <div className="floating-tech tech-js">
+              Next.js
+            </div>
+
+            <div className="floating-tech tech-ui">
+              Redux Toolkit
+            </div>
           </div>
 
           <div className="hero-mini-card">
             <span className="mini-icon">↗</span>
 
             <div>
-              <small>Currently building</small>
-              <strong>Production-grade interfaces</strong>
+              <small>Personal Product</small>
+              <strong>Building ShopHisaab</strong>
             </div>
 
             <span className="live-dot" />

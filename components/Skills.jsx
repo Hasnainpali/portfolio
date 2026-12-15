@@ -56,6 +56,8 @@ const skillGroups = [
     skills: [
       "Git",
       "GitHub",
+      "VS Code",
+      "Cursor",
       'SourceTree',
       'Docker',
       "Vercel",
